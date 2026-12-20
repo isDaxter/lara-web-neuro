@@ -12,4 +12,4 @@ Web profesional en español de Lara González Blanco, educadora social en O Barc
 | Directorio de salida | `public` | `./public` en la configuración de Wrangler |
 | Comando de despliegue | Gestionado por Pages | `npx wrangler deploy` |
 
-La portada está en `public/index.html`. La foto es ilustrativa. El teléfono y el correo abren las aplicaciones de contacto del dispositivo.
+La portada está en `public/index.html`. La portada usa una imagen ilustrativa de materiales de estimulación. El teléfono y el correo abren las aplicaciones de contacto del dispositivo.
