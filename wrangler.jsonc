@@ -1,0 +1,7 @@
+{
+  "name": "lara-web-neuro",
+  "compatibility_date": "2026-12-21",
+  "assets": {
+    "directory": "./public"
+  }
+}
