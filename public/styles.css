@@ -83,24 +83,15 @@ a:focus-visible { outline: 3px solid #a34a24; outline-offset: 4px; }
 }
 .brand strong { display: block; font-size: 1.12rem; letter-spacing: -.025em; }
 .brand small { color: var(--muted); font-size: .875rem; }
-.brand-mark {
-  flex: 0 0 auto;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  place-content: center;
-  gap: .13rem;
-  width: 2.45rem;
-  height: 2.45rem;
-  padding: .63rem;
+.brand-logo, .about-logo {
+  display: block;
+  object-fit: contain;
+  width: auto;
+  max-width: 100%;
+  height: auto;
   border-radius: 50%;
-  color: var(--sage);
-  background: var(--deep);
 }
-.brand-mark i { width: .53rem; height: .53rem; border: 1px solid currentColor; }
-.brand-mark i:nth-child(1) { border-radius: 65% 65% 22% 65%; }
-.brand-mark i:nth-child(2) { border-radius: 65% 65% 65% 22%; }
-.brand-mark i:nth-child(3) { border-radius: 65% 22% 65% 65%; }
-.brand-mark i:nth-child(4) { border-radius: 22% 65% 65% 65%; }
+.brand-logo { flex: 0 0 3.625rem; width: 3.625rem; }
 
 .site-nav {
   display: flex;
@@ -315,6 +306,9 @@ a:focus-visible { outline: 3px solid #a34a24; outline-offset: 4px; }
   gap: clamp(1.45rem, 6vw, 5.5rem);
   align-items: center;
 }
+.about-grid { grid-template-columns: minmax(0, 1fr) minmax(0, .55fr); }
+.about .section-copy { margin-top: .9rem; }
+.about-logo { width: min(100%, 14rem); justify-self: center; mix-blend-mode: multiply; }
 .registration { color: var(--green); font-weight: 700; margin-top: 1rem; }
 
 .contact { background: var(--deep); color: var(--white); }
@@ -348,6 +342,7 @@ a:focus-visible { outline: 3px solid #a34a24; outline-offset: 4px; }
   .site-nav { width: 100%; justify-content: space-between; gap: 0 .48rem; }
   .site-nav a { font-size: .85rem; }
   .site-nav .nav-contact { background: none; padding: 0; }
+  .brand-logo { flex-basis: 3rem; width: 3rem; }
   .hero { min-height: 0; }
   .hero h1 { font-size: clamp(2.3rem, 8.5vw, 3.4rem); }
   .hero-image { object-position: 54% center; }
